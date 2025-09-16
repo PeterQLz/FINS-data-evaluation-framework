@@ -1,7 +1,7 @@
 # FINS-data-evaluation-framework
 The publicly available dataset we used in the paper
 
-1. KrossKinetic/SP500-Financial-News-Articles-Time-Series
+1. KrossKinetic/SP500-Financial-News-Articles-Time-Series \\
 url: https://huggingface.co/datasets/KrossKinetic/SP500-Financial-News-Articles-Time-Series
 
 2. JanosAudran/financial-reports-sec
